@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    font-family: 'Outfit', sans-serif;
+    @apply text-slate-800 bg-slate-50 dark:text-slate-100 dark:bg-slate-950;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 dark:bg-slate-900/70 backdrop-blur-md border border-white/20 dark:border-slate-700/50 shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.2)];
+  }
+  
+  .glass-card {
+    @apply bg-white/60 dark:bg-slate-800/60 backdrop-blur-lg border border-white/40 dark:border-slate-700/60 shadow-xl transition-all duration-300;
+  }
+  
+  .mesh-bg {
+    background-color: #f8fafc;
+    background-image: 
+      radial-gradient(at 40% 20%, hsla(250, 100%, 74%, 0.15) 0px, transparent 50%),
+      radial-gradient(at 80% 0%, hsla(189, 100%, 56%, 0.15) 0px, transparent 50%),
+      radial-gradient(at 0% 50%, hsla(340, 100%, 76%, 0.15) 0px, transparent 50%);
+  }
+  
+  .dark .mesh-bg {
+    background-color: #020617;
+    background-image: 
+      radial-gradient(at 40% 20%, hsla(250, 100%, 60%, 0.15) 0px, transparent 50%),
+      radial-gradient(at 80% 0%, hsla(189, 100%, 46%, 0.15) 0px, transparent 50%),
+      radial-gradient(at 0% 50%, hsla(340, 100%, 66%, 0.15) 0px, transparent 50%);
+  }
+}
